@@ -1,13 +1,25 @@
+@import url(<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Betania+Patmos+In&display=swap" rel="stylesheet">);
+/*importar font diretamente do google font, font-family: "Betania Patmos In", cursive;*/
+
+
 #flex1{
     color:green; 
     display: flex; 
     align-items:center;
-    justify-content: center;} /*item pai*/
+    justify-content: center;
+
+;} /*item pai*/
+    
 
 ul{
     display: flex;
     gap: 60px;
     list-style: none;
+   font-family: "Betania Patmos In", cursive;
+  color: limegreen;
+
   } /*item filho*/
 
 
@@ -33,8 +45,25 @@ p{text-align: center;}
             /*todos os items ao centro*/
             border: 2px solid rgb(175, 143, 36);
             margin: 10px 5px;
-            padding: 20px 10px;
-    }
+            padding: 20px 10px; }
+
+  h1::after{
+  content: "";
+  display: block;
+  position:relative;
+background-color: rgb(218, 125, 20);
+width: 150px;
+height: 3px;}
+
+  h2::before{
+  content: "";
+  display: block;
+  position:absolute;
+background-color: rgb(218, 125, 20);
+width: 150px;
+height: 3px;}
+
+
     li{color: red; border: 2px solid rebeccapurple;}
 
 .flex4{
@@ -45,6 +74,7 @@ p{text-align: center;}
 
 .flex5{display: flex;
     flex-direction: column; align-items: end;}
+
     
     
 
